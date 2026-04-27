@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuvynder | Assistência Técnica e Venda de PCs</title>
+    <meta
+      name="description"
+      content="Nuvynder: assistência técnica, manutenção de computadores e venda de PCs em São Paulo."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="container nav">
+        <div class="brand">
+          <span class="brand__mark">N</span>
+          <span class="brand__name">Nuvynder</span>
+        </div>
+        <a class="btn btn--ghost" href="#contato">Falar no WhatsApp</a>
+      </nav>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Assistência técnica em São Paulo</p>
+        <h1>Seu PC em dia: manutenção, upgrades e venda de máquinas prontas.</h1>
+        <p class="hero__lead">
+          Atendimento rápido, diagnóstico transparente e suporte para casa e empresa.
+          A Nuvynder cuida do seu computador do início ao fim.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="#servicos">Ver serviços</a>
+          <a class="btn btn--secondary" href="tel:+5511977867778">Ligar agora</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="servicos">
+        <div class="container">
+          <h2>Serviços principais</h2>
+          <div class="grid grid--3">
+            <article class="card">
+              <h3>Manutenção e reparos</h3>
+              <p>
+                Formatação, limpeza interna, troca de peças e resolução de lentidão,
+                travamentos e falhas.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Montagem e upgrade</h3>
+              <p>
+                Montagem de computadores sob medida para estudo, trabalho, design e
+                games com foco em custo-benefício.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Suporte para empresas</h3>
+              <p>
+                Configuração de rede, manutenção preventiva e suporte técnico para
+                equipes e escritórios.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="diferenciais">
+        <div class="container">
+          <h2>Por que escolher a Nuvynder?</h2>
+          <ul class="list">
+            <li>Diagnóstico claro e sem termos complicados.</li>
+            <li>Atualizações durante o serviço para você acompanhar tudo.</li>
+            <li>Atendimento local em São Paulo (Saúde e região).</li>
+            <li>Opções de pagamento e pacotes para manutenção recorrente.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="container contact">
+          <div>
+            <h2>Entre em contato</h2>
+            <p><strong>Telefone/WhatsApp:</strong> (11) 97786-7778</p>
+            <p>
+              <strong>Endereço:</strong> Av. Padre Arlindo Vieira, 3619 – Saúde,
+              São Paulo – SP, 04294-000
+            </p>
+          </div>
+          <form class="contact__form" id="orcamentoForm">
+            <label>
+              Nome
+              <input type="text" name="nome" required />
+            </label>
+            <label>
+              WhatsApp
+              <input type="tel" name="telefone" required />
+            </label>
+            <label>
+              O que você precisa?
+              <textarea name="mensagem" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn">Pedir orçamento</button>
+            <p class="form__feedback" id="feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="ano"></span> Nuvynder. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
